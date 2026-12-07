@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="The official personal website of Ricvicjr.">
+<title>Ricvicjr | Official Website</title>
+
+<style>
+:root {
+    --bg: #081426;
+    --panel: #10213a;
+    --text: #f4f7fb;
+    --muted: #b6c4d8;
+    --accent: #55c7f3;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+.container {
+    width: 92%;
+    max-width: 1120px;
+    margin: auto;
+}
+
+header {
+    background: #10213a;
+    padding: 20px 0;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    justify-content: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: var(--accent);
+}
+
+.brand {
+    text-align: center;
+    font-size: 25px;
+    font-weight: bold;
+    color: var(--accent);
+    margin-bottom: 15px;
+}
+
+.hero {
+    text-align: center;
+    padding: 90px 15px;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 7vw, 65px);
+    color: var(--accent);
+}
+
+.hero p {
+    color: var(--muted);
+    font-size: 18px;
+}
+
+.button {
+    display: inline-block;
+    background: var(--accent);
+    color: #081426;
+    padding: 12px 22px;
+    margin: 10px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 65px 0;
+    border-top: 1px solid #263b55;
+}
+
+h2 {
+    color: var(--accent);
+    text-align: center;
+    font-size: 30px;
+}
+
+.card {
+    background: var(--panel);
+    padding: 25px;
+    margin: 18px auto;
+    max-width: 700px;
+    border-radius: 15px;
+}
+
+.card h3 {
+    color: var(--accent);
+}
+
+.card p {
+    color: var(--muted);
+}
+
+.profile {
+    text-align: center;
+}
+
+.profile p {
+    font-size: 17px;
+}
+
+footer {
+    background: #10213a;
+    padding: 30px;
+    text-align: center;
+    color: var(--muted);
+}
+
+@media(max-width: 600px) {
+    .hero {
+        padding: 55px 15px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="container">
+        <div class="brand">RICVICJR</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#profile">Profile</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+    <div class="container">
+        <h1>WELCOME TO RICVICJR</h1>
+
+        <p>Hello! My name is Ricvicjr.</p>
+
+        <p>
+            Welcome to my official digital home.
+            A place where my identity, ideas,
+            ambitions, projects and achievements
+            come together.
+        </p>
+
+        <a href="#about" class="button">
+            Discover My Story
+        </a>
+    </div>
+</section>
+
+<section id="about">
+    <div class="container">
+        <h2>ABOUT ME</h2>
+
+        <div class="card">
+            <p>
+                Welcome to my personal website.
+                I am Ricvicjr, and this is my digital
+                space where I share my journey,
+                personal experiences, interests,
+                ambitions and achievements.
+            </p>
+
+            <p>
+                This website represents my identity
+                and provides an opportunity to connect
+                with people around the world.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="profile">
+    <div class="container">
+        <h2>MY PERSONAL PROFILE</h2>
+
+        <div class="card profile">
+            <h3>Personal Information</h3>
+
+            <p><strong>Name:</strong> Ricvicjr</p>
+
+            <p><strong>Date of Birth:</strong>
+            August 1, 1998</p>
+
+            <p><strong>Website:</strong>
+            victor.info</p>
+
+            <p><strong>GitHub:</strong>
+            akanjrvictor-ctfr</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <div class="container">
+        <h2>MY PROJECTS AND ACHIEVEMENTS</h2>
+
+        <div class="card">
+            <h3>My Projects</h3>
+            <p>
+                This section will showcase my
+                personal projects, creative work
+                and achievements.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>My Vision</h3>
+            <p>
+                To keep learning, growing,
+                developing new ideas and creating
+                meaningful opportunities.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>My Future Goals</h3>
+            <p>
+                Building a strong personal identity,
+                developing my skills and making
+                a positive impact.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="container">
+        <h2>CONTACT ME</h2>
+
+        <div class="card profile">
+            <p>
+                Thank you for visiting my website.
+                I welcome conversations,
+                enquiries and connections.
+            </p>
+
+            <a
+                href="https://wa.me/2349067722077"
+                class="button"
+                target="_blank"
+                rel="noopener">
+                Contact Me on WhatsApp
+            </a>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <p>
+        © <span id="year"></span> Ricvicjr.
+        All Rights Reserved.
+    </p>
+
+    <p>My Identity. My Vision. My Digital World.</p>
+</footer>
+
+<script>
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+</script>
+
+</body>
+  </html>
+  
